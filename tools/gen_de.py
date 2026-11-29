@@ -386,7 +386,7 @@ w(".gitbook.yaml", "root: ./\n\nstructure:\n  readme: README.md\n  summary: SUMM
 w("gitbook-docs.yaml", """
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "CHEG 210: Applied Mathematics for Chemical Engineers"
+  title: "CHEG 210: Applied Math for Chemical Engineers"
   structure:
     - type: space
       key: space-cheg210-course-book
