@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: "CHEG 210: Applied Mathematics for Chemical Engineers"
+  structure:
+    - type: space
+      key: space-cheg210-course-book
+      title: CHEG 210 Course Book
+      path: course
+      default: true
+      content:
+        directory: ./
