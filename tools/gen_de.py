@@ -342,7 +342,7 @@ This is the archived course book for the Spring 2026 offering. All workbooks, ho
 | **Format** | 13 weekly modules · fill-in workbooks · weekly homework · 3 tests + final |
 | **Main text** | Boyce & DiPrima, *Elementary Differential Equations and Boundary-Value Problems* |
 | **Second text** | Rice, Do & Maneval, *Applied Mathematics and Modeling for Chemical Engineers* |
-| **Video lectures** | [YouTube playlist of course lectures]({CHANNEL}) |
+| **Video lectures** | [Course lectures on YouTube]({CHANNEL}) |
 
 ## What you will be able to do
 
